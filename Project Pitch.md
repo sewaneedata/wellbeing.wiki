@@ -1,4 +1,4 @@
-Here is the link to the presentation:[Here](https://docs.google.com/presentation/d/1LCiqa918fD-KQGouWU12IKBgcF3phBt5kkT1SX0NkyM/edit?usp=sharing)
+Here is the link to the presentation: [Here](https://docs.google.com/presentation/d/1LCiqa918fD-KQGouWU12IKBgcF3phBt5kkT1SX0NkyM/edit?usp=sharing)
 
 # Project Pitch Script 
 We’re Temi, Michael, Sam and Jarely! And we’re the Well-being Dream Team!
