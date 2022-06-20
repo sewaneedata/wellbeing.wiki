@@ -1,4 +1,1 @@
-# Welcome to the wellbeing wiki!
-
-## Links:
-[Shark-Tank Slides](./Well-being.pdf)
+# Welcome to the Sewanee DataLab 2022 Well-being wiki!
