@@ -4,7 +4,7 @@
 ## Final Project
 
 ## Project Contributors:
-Temi Adejumobi C'24
-Michael Komnick C'24
-Jarely Soriano C'23
-Samantha Dean C'23
+Temi Adejumobi C'24  
+Michael Komnick C'24  
+Jarely Soriano C'23  
+Samantha Dean C'23  
