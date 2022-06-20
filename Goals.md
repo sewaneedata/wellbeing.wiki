@@ -11,8 +11,6 @@ At minimum, the dashboard will display our findings in an appealing and concise 
 For this project we aspire to deliver a reproducible “assessment” of student flourishing. We hope this will help with preventive measures and interventions of mental health crises. We want to create an interactive dashboard that provides more in depth details on the correlations between flourishing and various behavioral habits. In the end, we hope to come with more research questions that can be answered by future DataLab interns. In the long term, we envision our research on flourishing extending beyond Sewanee to other academic institutions.
 
 # Pre-Mortem
-## Wellbeing Dream Team: Temi, Jarely, Sam, and Michael
-### June 17th, 2022
 
 In the unlikely event that our plans do not come to fruition and the project is a complete failure, we have provided some possible reasons why this might occur: A key potential pain point we highlighted is a lack of planning around deliverables and perhaps needing a kick in the right direction. Not leaving enough time to complete deliverables for both DataLab and Dr. Noffsinger-Frazier could make our work rushed and second-rate. Currently, we prevent this from happening by having everyone pitch in on the deliverables and working ahead whenever we have free time. Another way we prevent this is by asking each other to provide input on the deliverables so we are all on the same page when presenting/turning the final deliverables in. 
 
