@@ -1,7 +1,8 @@
-# [Goals and Acceptance Presentation](https://docs.google.com/presentation/d/1n1WnqnwxUF4HrH-yBo7pV-MjE_CzNzhI/edit?usp=sharing&ouid=107454052234014703512&rtpof=true&sd=true)
+[Goals and Acceptance/ Pre-mortem Presentation](https://docs.google.com/presentation/d/1n1WnqnwxUF4HrH-yBo7pV-MjE_CzNzhI/edit?usp=sharing&ouid=107454052234014703512&rtpof=true&sd=true)
+
 # Our Goals and Acceptance Criteria
-# Wellbeing Dream Team: Temi, Jarely, Sam, and Michael
-# June 17th, 2022
+## Wellbeing Dream Team: Temi, Jarely, Sam, and Michael
+### June 17th, 2022
 
 Ideally by the end of the internship our team will have completed our project on student well-being with Dr. Nicole Noffsinger-Frazier. The central goal behind our work is to create a database for the Healthy Minds Survey data from 2016 to the present. Using this data we will analyze changes over time in flourishing and student mental and physical health markers. Specifically, we will answer the proposed research questions given to us by Dr. Noffsinger-Frazier while posing our own. Since this data is being made available for the first time, we will build a simple dashboard of our findings to display publicly on the University Health Service’s website for various audiences to view.
 
@@ -10,8 +11,8 @@ At minimum, the dashboard will display our findings in an appealing and concise 
 For this project we aspire to deliver a reproducible “assessment” of student flourishing. We hope this will help with preventive measures and interventions of mental health crises. We want to create an interactive dashboard that provides more in depth details on the correlations between flourishing and various behavioral habits. In the end, we hope to come with more research questions that can be answered by future DataLab interns. In the long term, we envision our research on flourishing extending beyond Sewanee to other academic institutions.
 
 # Pre-Mortem
-# Wellbeing Dream Team: Temi, Jarely, Sam, and Michael
-# June 17th, 2022
+## Wellbeing Dream Team: Temi, Jarely, Sam, and Michael
+### June 17th, 2022
 
 In the unlikely event that our plans do not come to fruition and the project is a complete failure, we have provided some possible reasons why this might occur: A key potential pain point we highlighted is a lack of planning around deliverables and perhaps needing a kick in the right direction. Not leaving enough time to complete deliverables for both DataLab and Dr. Noffsinger-Frazier could make our work rushed and second-rate. Currently, we prevent this from happening by having everyone pitch in on the deliverables and working ahead whenever we have free time. Another way we prevent this is by asking each other to provide input on the deliverables so we are all on the same page when presenting/turning the final deliverables in. 
 
