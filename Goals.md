@@ -1,4 +1,4 @@
-Here is the link to the presentation:[Here](https://docs.google.com/presentation/d/1n1WnqnwxUF4HrH-yBo7pV-MjE_CzNzhI/edit?usp=sharing&ouid=107454052234014703512&rtpof=true&sd=true)
+Here is the link to the presentation: [Here](https://docs.google.com/presentation/d/1n1WnqnwxUF4HrH-yBo7pV-MjE_CzNzhI/edit?usp=sharing&ouid=107454052234014703512&rtpof=true&sd=true)
 
 # Our Goals and Acceptance Criteria
 ## Wellbeing Dream Team: Temi, Jarely, Sam, and Michael
