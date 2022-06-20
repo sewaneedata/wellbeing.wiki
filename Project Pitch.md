@@ -1,4 +1,6 @@
-# Project Pitch 
+Here is the link to the presentation:[Here](https://docs.google.com/presentation/d/1LCiqa918fD-KQGouWU12IKBgcF3phBt5kkT1SX0NkyM/edit?usp=sharing)
+
+# Project Pitch Script 
 We’re Temi, Michael, Sam and Jarely! And we’re the Well-being Dream Team!
 
 Sewanee has fostered some of the greatest academics and so many are flourishing and thrive! But how? What can we learn from those who are thriving? Over the past decade, the rate of depression, anxiety and serious thoughts of suicide has doubled among college students, according to Daniel Eisenberg, a professor at U.C.L.A. and a principal investigator of the Healthy Minds Study, an annual survey of thousands of students across the country. (Hartocollis, New York Times 2021)
@@ -12,6 +14,3 @@ The data will be used to publish findings that are accessible and transparent to
 Dr. Nicole Noffsinger-Frazier, now the associate Dean of Flourishing is our DataLab partner and Dr. Gray, the senior director of Equity, Equal Opportunity and Title Ix is our project mentor. There isn't a more passionate group of people for this project! 
 
 We’re at an age and in an environment that determines our habits as adults. We can revolutionize how we think about life at college and set students up for fostering healthy lives. It’s critical in this moment now more than ever to divert our attention to make wellness information and resources easy and free to understand and access
-
-
-## Link to the [slide presentation](https://docs.google.com/presentation/d/1LCiqa918fD-KQGouWU12IKBgcF3phBt5kkT1SX0NkyM/edit?usp=sharing)
