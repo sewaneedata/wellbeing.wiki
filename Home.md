@@ -1,7 +1,11 @@
 # Welcome to the Sewanee DataLab 2022 Well-being wiki!
-## Project Summary
+## Project Summary:
 
-## Final Project
+The Well-being Dream Team is working in collaboration with Dr. Nicole Noffsinger-Frazier, the Associate Dean of Flourishing and Wellness, to crack the code to student flourishing! Sewanee has four years of Healthy Minds Survey data, which is an annual web-based survey study that examines mental health, service utilization, and related issues among undergraduate and graduate students. Our goal of this project was to make an interactive dashboard to publicly display our findings of Sewanee student mental health for the first time!
+
+## Final Project:
+
+Here is the link to our final dashboard: [Here]()
 
 ## Project Contributors:
 Temi Adejumobi C'24  
