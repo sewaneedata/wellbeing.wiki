@@ -1,4 +1,4 @@
-Here is the link to the presentation: [Here](https://www.canva.com/design/DAFEzvQ17Jw/RaoMnIYXKFWWew90za9bBw/view?utm_content=DAFEzvQ17Jw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+Here is the link to the presentation: [Here](./Data_Description.pdf)
 
 # Data Description
 
