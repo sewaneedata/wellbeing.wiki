@@ -1,5 +1,5 @@
 Here is the link to the presentation:
-[Here](https://www.canva.com/design/DAFEc2FWKOU/U7kqfgTuEZRJRgyRSjINuA/view?utm_content=DAFEc2FWKOU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+[Here](lit_review.pdf)
 
 # Literature Review: College Student Well-being
 ## Well-being Dream Team: Temi Adejumobi, Jarely Soriano, Michael Komnick, and Sam Dean
