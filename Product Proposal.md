@@ -1,4 +1,4 @@
-Here is the link to the presentation: [Here]()
+Here is the link to the presentation: [Here](./proposal_mockup.pdf)
 
 # Product Proposal and Mockup
 ## Wellbeing Dream Team
