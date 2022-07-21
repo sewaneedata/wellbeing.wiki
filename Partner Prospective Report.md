@@ -1,4 +1,4 @@
-Here is the link to the presentation: [Here](./Partner\ Prospective\ Report.pdf)
+Here is the link to the presentation: [Here](./Partner%20Prospective%20Report.pdf)
 
 # Partner Perspective Report
 ## Well-being Dream Team: Temi Adejumobi, Jarely Soriano, Michael Komnick, and Sam Dean
