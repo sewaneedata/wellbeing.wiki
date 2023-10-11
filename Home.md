@@ -5,7 +5,8 @@ The Well-being Dream Team is working in collaboration with Dr. Nicole Noffsinger
 
 ## Final Project:
 
-Here is the link to our final dashboard: [Here](https://projects.sewanee.dev/wellbeing)
+[Our Sewanee Page](https://new.sewanee.edu/sewanee-datalab/projects/datalab-2022/cracking-the-code-to-student-flourishing/)  
+[Our Final Dashboard](https://datalabprojects.sewanee.edu/wellbeing)
 
 ## Project Contributors:
 Temi Adejumobi C'24  
